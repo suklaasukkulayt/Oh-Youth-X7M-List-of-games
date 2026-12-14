@@ -270,7 +270,7 @@ Most of the games here are the Japanese(Famicom) versions instead of EU or US.
 262: Season Garden  
 263: Sea War  
 264: Shoot  
-265: Shoe Put  
+265: Shot Put  
 266: Shrew Mouse  
 267: Sky Destroyer  
 268: Sky Invader  
