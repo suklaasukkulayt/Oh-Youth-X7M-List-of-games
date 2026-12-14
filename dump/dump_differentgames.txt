@@ -1,0 +1,179 @@
+1: Chitei Tanken
+2: Angry Bird
+3: Contra1
+4: Super Contra 2
+5: Jackal
+6: Rush' N Attack
+7: Mitsume Ga Tooru
+8: Snow Bros
+9: Contra Force
+10: Super Contra 6
+11: Super Contra 7
+12: Super Contra 8
+13: Final Mission
+14: Super Mario Bros
+15: Super Mario Bros3
+16: Super Mario 6
+17: Super Mario 9
+18: Super Mario 10
+19: Dr Mario
+20/95/255/415: Mario Bros
+21/181/341: Discus Put
+22/182/342: Dominoes
+23/183/343: Donkey Kong Jr Math
+24/184/344: Door Door
+25/185/345: Dragon Den
+26/186/346: Dune War
+27/187/347: Eggs
+28/188/348: Billiard
+29/189/349: Enchanter
+30/190/350: Exitebike
+31/191/351: Exerion
+32/192/352: F1 Race
+33/193/353: Slalom
+34/194/354: Field Combat
+35/195/355: Airway
+36/196/356: Final Man
+37/197/357: Firebase
+38/198/358: First Defender
+39/199/359: Destroy I
+40/200/360: Fish War
+41/201/361: Five Days
+42/202/362: Formation Z
+43/203/363: Frantic Mouse
+44/204/364: Freecell
+45/205/365: Front Line
+46/206/366: Fruit
+47/207/367: Fruit Dish
+48/208/368: Future Tank
+49/209/369: Galaga
+50/210/370: Galaxian
+51/211/371: Gallagant
+52/212/372: Garden War
+53/213/373: Gate
+54/214/374: Ghost Palace
+55/215/375: Ghost Ship
+56/216/376: Glommy Chess
+57/217/377: Goal Keeper
+58/218/378: Goblet Tower
+59/219/379: Golf
+60/220/380: Golfer
+61/221/381: Grot Kid
+62/222/382: Hallihoo
+63/223/383: Pocky
+64/224/384: Hexapod War
+65/225/385: High Jump
+66/226/386: Memory Test
+67/227/387: Hit Mouse
+68/228/388: Hoodle
+69/229/389: Hot Speed
+70/230/390: Hyper Olympic
+71/231/391: Hyper Sports
+72/232/392: Ikki
+73/233/393: Inkfish
+74/234/394: IQ Champion
+75/235/395: Javelin
+76/236/396: Jewelry
+77/237/397: Joust
+78/238/398: Jumping Kid
+79/239/399: Jungly Guy
+80/240/400: Karateka
+81/241/401: Elevator Action
+82/242/402: Space Invaders
+83/243/403: Levin Action
+84/244/404: Link
+85/245/405: Jump Long
+86/246/406: Lucky Time
+87/247/407: Lunar Ball
+88/248/408: Lunarian
+89/249/409: Lunation
+90/250/410: Mad Xmas
+91/251/411: Magic Bubble
+92/252/412: Magic Place
+93/253/413: Man In Red
+94/254/414: Mappy
+96/256/416: Mars
+97/257/417: Mars Man
+98/258/418: Maze
+99/259/419: Maze Maid
+100/260/420: Millipede
+101/261/421: Miner
+102/262/422: Motoboat
+103/263/423: Move Box
+104/264/424: Nibbles
+105/265/425: Night Arrow
+106/266/426: Ninja Kun
+107/267/427: Numbers
+108/268/428: Nuts Milk
+109/269/429: Old Maid
+110/270/430: Muscle
+111/271/431: Pac-Man
+112/272/432: Paigow
+113/273/433: Panzer Attack
+114/274/434: Pathway
+115/275/435: Dream Way
+116/276/436: Penguin
+117/277/437: Penta Base
+118/278/438: Pillar
+119/279/439: Pinball
+120/280/440: Plush Dog
+121/281/441: Pobble
+122/282/442: Poker
+123/283/443: Polar Bat
+124/284/444: Pooyan
+125/285/445: Popeye
+126/286/446: Word Puzzle
+127/287/447: Puzzle
+128/288/448: Pyramid
+129/289/449: Radish Field
+130/290/450: Raid On Bungelin
+131/291/451: Rescue Kuck
+132/292/452: Resistant
+133/293/453: Risker
+134/294/454: Road Fighter
+135/295/455: Robot
+136/296/456: Roge Brer
+137/297/457: Rudder
+138/298/458: Rural Goblin
+139/299/459: Salver
+140/300/460: Santa Claus
+141/301/461: Scuba Hunt
+142/302/462: Season Garden
+143/303/463: Sea War
+144/304/464: Shoot
+145/305/465: Shot Put
+146/306/466: Shrew Mouse
+147/307/467: Sky Destroyer
+148/308/468: Sky Invader
+149/309/469: Small Mario
+150/310/470: Snowball
+151/311/471: Space Et
+152/312/472: Space War
+153/313/473: Spar
+154/314/474: Star
+155/315/475: Star Fighter
+156/316/476: Star Force
+157/317/477: Star Gate
+158/318/478: Strafe
+159/319/479: Stub Game
+160/320/480: Surface Fire
+161/321/481: Tactful
+162/322/482: Tactful Mokey
+163/323/483: Tennis
+164/324/484: The Archer
+165/325/485: The Farmer
+166/326/486: TNT
+167/327/487: Transmission
+168/328/488: Triple Jump
+169/329/489: Twin Boar
+170/330/490: Twin Cards
+171/331/491: Twin Copters
+172/332/492: Twin Fish
+173/333/493: Undersea Arena
+174/334/494: Urban Champion
+175/335/495: Warpman
+176/336/496: Warrior
+177/337/497: Way Out
+178/338/498: Wrestle
+179/339/499: X Racing
+180/340/500: Zippy Race
